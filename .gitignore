@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+
+# The saved game of the player (created on the first start)
+backend/data/
+
+# System files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,2 @@
+# SQLite databases: never change line endings, never diff as text
+*.db binary
