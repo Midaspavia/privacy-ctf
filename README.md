@@ -12,8 +12,8 @@ A capture-the-flag game built in a ZHAW project to teach privacy attacks: Angula
 
 ### My contribution (Midas Pavia Dominguez)
 
-- First playable prototype (React) and the Angular frontend
-- Large parts of the backend: game rules, progress storage and REST endpoints
+- Worked on both the frontend (Angular) and the backend (FastAPI), starting with the first playable prototype in React
+- Game rules, progress storage and REST endpoints
 - SQL sandbox that runs player queries safely (allowed statements and functions, limits)
 - Waiting time after repeated wrong answers, with tests
 
